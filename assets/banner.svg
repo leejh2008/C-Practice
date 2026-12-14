@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-label="C Practice">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07131f"/>
+      <stop offset="52%" stop-color="#123a52"/>
+      <stop offset="100%" stop-color="#0d6b66"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0v28" fill="none" stroke="#5eead4" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="880" height="240" fill="url(#bg)"/>
+  <rect width="880" height="240" fill="url(#grid)"/>
+  <circle cx="762" cy="26" r="180" fill="url(#glow)"/>
+
+  <text x="846" y="66" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="64" fill="#2dd4bf" fill-opacity="0.14" text-anchor="end">&amp;</text>
+  <text x="846" y="96" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" fill="#5eead4" fill-opacity="0.45" text-anchor="end" letter-spacing="2.5">leejh2008</text>
+
+  <rect x="64" y="62" width="5" height="92" rx="2.5" fill="url(#bar)"/>
+
+  <text x="88" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="41" font-weight="700" fill="#f0fdfa" letter-spacing="0.5">C Practice</text>
+  <text x="90" y="136" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="17" fill="#5eead4" letter-spacing="2.5">洛谷题解 · 蓝桥题解 · 指针与链表</text>
+
+  <line x1="88" y1="160" x2="560" y2="160" stroke="#2dd4bf" stroke-opacity="0.28" stroke-width="1"/>
+
+  <text x="88" y="190" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" fill="#8faeae" letter-spacing="1">26 files · 1933 lines · C / Dev-C++</text>
+
+  <g font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12">
+    <rect x="656" y="118" width="72" height="26" rx="13" fill="#2dd4bf" fill-opacity="0.12" stroke="#2dd4bf" stroke-opacity="0.35"/>
+    <text x="692" y="135" fill="#5eead4" text-anchor="middle">指针</text>
+    <rect x="738" y="118" width="72" height="26" rx="13" fill="#2dd4bf" fill-opacity="0.12" stroke="#2dd4bf" stroke-opacity="0.35"/>
+    <text x="774" y="135" fill="#5eead4" text-anchor="middle">结构体</text>
+    <rect x="815" y="118" width="52" height="26" rx="13" fill="#2dd4bf" fill-opacity="0.12" stroke="#2dd4bf" stroke-opacity="0.35"/>
+    <text x="841" y="135" fill="#5eead4" text-anchor="middle">链表</text>
+    <rect x="694" y="154" width="72" height="26" rx="13" fill="#5eead4" fill-opacity="0.10" stroke="#5eead4" stroke-opacity="0.28"/>
+    <text x="730" y="171" fill="#99f6e4" text-anchor="middle">洛谷</text>
+    <rect x="776" y="154" width="91" height="26" rx="13" fill="#5eead4" fill-opacity="0.10" stroke="#5eead4" stroke-opacity="0.28"/>
+    <text x="821" y="171" fill="#99f6e4" text-anchor="middle">蓝桥杯</text>
+  </g>
+
+  <rect x="0" y="236" width="880" height="4" fill="url(#bar)" fill-opacity="0.5"/>
+</svg>

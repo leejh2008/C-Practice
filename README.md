@@ -1,63 +1,152 @@
-# 🔧 C-Practice：C 语言学习笔记与数据结构练习
+<div align="center">
+  <img src="assets/banner.svg" alt="C Practice" width="100%">
+</div>
 
-用 **C 语言** 完成的基础语法、算法题和数据结构练习，代码带详细中文注释，记录学习过程中的思路和踩坑点。
+<div align="center">
 
-## 🗂️ 内容导航
+![C](https://img.shields.io/badge/C-C99-2dd4bf?style=flat-square&logo=c&logoColor=white)
+![DevCpp](https://img.shields.io/badge/IDE-Dev--C%2B%2B-5eead4?style=flat-square)
+![Luogu](https://img.shields.io/badge/洛谷-6_题-14b8a6?style=flat-square)
+![Lanqiao](https://img.shields.io/badge/蓝桥杯-5_题-0d9488?style=flat-square)
+![last commit](https://img.shields.io/github/last-commit/leejh2008/C-Practice?style=flat-square&color=2dd4bf)
 
-### 一、基础语法与小程序
+</div>
 
-|文件|内容|
-|-|-|
-|`main1001.cpp`|计算两数之和|
-|`main1002.cpp`|洛谷：计算三角形面积|
-|`main1003.cpp`|倒序输出|
-|`10121.cpp`|函数：算周长|
-|`10131.cpp`|闰年展示（输入起止年份）|
+C 语言的入门到数据结构。从 `scanf` / `printf` 开始，到用 `malloc` 手写动态数组，再到把链表从零建起来、正着走一遍倒着走一遍。
 
-### 二、算法与题解（洛谷 / 蓝桥杯）
+**全部带中文注释**，包括当时踩的坑。和 [`Java-study-routine`](https://github.com/leejh2008/Java-study-routine) 是并行的两条线，同一批题目会换语言再写一遍，对比两种语言的差别。
 
-|文件|内容|要点|
-|-|-|-|
-|`10051.cpp`|选择排序|数组、双层循环|
-|`10151.cpp`|蓝桥：社团出游|使用 `qsort` 与比较函数排序|
-|`10161.cpp` / `10162.cpp`|蓝桥：迎新配送 / 讲义补订|输入处理、区间计算|
-|`10171.cpp`|蓝桥：社团合影|数据量大时冒泡 / 选择 / 插入排序会超时，需换更高效的排序|
-|`10172.cpp`|蓝桥：彩带拆除|数组上限略大于 1e5|
-|`main10032.cpp`|统计单词数|字符串处理|
-|`main10041.cpp`|洛谷：笨小猴|数学库 `sqrt`、质数判断|
-|`main10042.cpp`|珠心算测验|数组与枚举|
-|`main10061.cpp` / `main10062.cpp`|质数筛 / 质数口袋|质数相关|
+<br>
 
-### 三、结构体与数据结构
+## 📊 一眼看过去
 
-|文件|内容|要点|
-|-|-|-|
-|`main10261.cpp`|结构体基础|`typedef`|
-|`main10262.cpp`|链式结构初步|节点保存数据|
-|`main10263.cpp` \~ `main10301.cpp`|洛谷 P5740 / P5741 / P5738：学生成绩类结构体题|结构体数组、排序比较|
-|`10111.cpp` / `10201.cpp`|动态数组功能实现|`malloc` / `free`、指针指向首元素|
-|`链表11011.cpp` / `链表11081.cpp`|链表的创建、增删等操作|数据域 + 指针域、动态内存申请与释放|
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <h2>26</h2>
+      <sub>C 源文件</sub>
+    </td>
+    <td align="center" width="25%">
+      <h2>1933</h2>
+      <sub>代码行数</sub>
+    </td>
+    <td align="center" width="25%">
+      <h2>11</h2>
+      <sub>算法题解</sub>
+    </td>
+    <td align="center" width="25%">
+      <h2>6</h2>
+      <sub>数据结构练习</sub>
+    </td>
+  </tr>
+</table>
 
-## 🔖 文件命名约定
+<br>
 
-数字部分为 `月日 + 序号`，例如 `10051` 表示 10 月 5 日第 1 题，方便按时间回顾进度。
+## 🗂 内容导航
 
-## ▶️ 如何运行
+### 一 · 基础语法
 
-1. 安装 C 编译器（Windows 可用 Dev-C++ 或 MinGW 的 `gcc`）。
-2. 编译运行，例如：`gcc 10051.cpp -o 10051` 然后执行 `10051`。
-文件后缀为 `.cpp`，但代码是标准 C，如用 `gcc` 编译可加 `-x c`。
-3. 程序从标准输入读取数据，按各题要求输入即可。
+| 文件 | 内容 | 考点 |
+| :-- | :-- | :-- |
+| [`main1001.cpp`](main1001.cpp) | 计算两数之和 | `scanf` / `printf` 格式符 |
+| [`main1002.cpp`](main1002.cpp) | 洛谷：计算三角形面积 | 浮点运算、`%.2f` |
+| [`main1003.cpp`](main1003.cpp) | 倒序输出 | 数组反向遍历 |
+| [`10121.cpp`](10121.cpp) | 用函数算周长 | 函数定义与返回值 |
+| [`10131.cpp`](10131.cpp) | 闰年展示 | 分支判断、区间遍历 |
+| [`10311.cpp`](10311.cpp) | 递归求阶乘 | 递归终止条件 |
 
-## 🎯 我在这里练到了什么
+### 二 · 洛谷题解
 
-* 指针与动态内存：`malloc` / `free`、申请失败的判断
-* 链表：结点创建、插入、删除、遍历
-* 排序与复杂度意识：知道什么时候 O(n²) 排序会超时
-* 写注释、记笔记的习惯
+| 文件 | 题目 | 考点 |
+| :-- | :-- | :-- |
+| [`main10032.cpp`](main10032.cpp) | 统计单词数 | 字符串处理、边界情况 |
+| [`main10041.cpp`](main10041.cpp) | 笨小猴 | `sqrt` 开平方、质数判断 |
+| [`main10042.cpp`](main10042.cpp) | 珠心算测验 | 数组去重、枚举 |
+| [`main10263.cpp`](main10263.cpp) | P5740 最厉害的学生 | 结构体排序 |
+| [`main10264.cpp`](main10264.cpp) | P5741 旗鼓相当的对手（加强版） | 结构体、多条件比较 |
+| [`main10301.cpp`](main10301.cpp) | P5738 歌唱比赛 | 去掉最高最低分求平均 |
 
-## 📮 联系
+### 三 · 蓝桥题解
 
-* GitHub：[@leejh2008](https://github.com/leejh2008)
-* 邮箱:lijinhong2008@outlook.com
+| 文件 | 题目 | 考点 |
+| :-- | :-- | :-- |
+| [`10151.cpp`](10151.cpp) | 社团出游 | `qsort` + 比较函数 |
+| [`10161.cpp`](10161.cpp) | 迎新配送 | 输入处理 |
+| [`10162.cpp`](10162.cpp) | 讲义补订 | 区间计算 |
+| [`10171.cpp`](10171.cpp) | 社区合影 | 数据量到 1e5，冒泡/选择/插入会超时，得换高效排序 |
+| [`10172.cpp`](10172.cpp) | 彩带拆除 | 数组上限留余量（略大于 1e5） |
 
+### 四 · 算法与数据结构
+
+| 文件 | 内容 | 用到了什么 |
+| :-- | :-- | :-- |
+| [`10051.cpp`](10051.cpp) | 选择排序 | 双层循环、交换 |
+| [`main10061.cpp`](main10061.cpp) · [`main10062.cpp`](main10062.cpp) | 质数筛 / 质数口袋 | 筛法、质数判定 |
+| [`10111.cpp`](10111.cpp) · [`10201.cpp`](10201.cpp) | **手写动态数组** | `malloc` / `realloc` / `free`、容量翻倍 |
+| [`main10261.cpp`](main10261.cpp) · [`main10262.cpp`](main10262.cpp) | 结构体 → 链式结构初步 | `typedef struct`、`->` 访问成员 |
+| [`链表11011.cpp`](链表11011.cpp) | **单链表**：创建、插入、删除、查找、遍历 | 结点结构、指针操作 |
+| [`链表11081.cpp`](链表11081.cpp) | 链表进阶：**原地反转** + 整表释放 | 三指针法反转、防止内存泄漏 |
+
+<br>
+
+## 🔗 链表这条线
+
+两个文件是一条完整的学习路径，建议按顺序看：
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 1️⃣ 先把链表跑起来
+`链表11011.cpp`
+
+头插 / 尾插建表、按值查找、删除结点、遍历打印。
+重点在**指针怎么挪**，以及删除时怎么不把链断掉。
+
+</td>
+<td width="50%" valign="top">
+
+### 2️⃣ 再让它能倒着走
+`链表11081.cpp`
+
+三指针法原地反转（`pre` / `curr` / `next`），
+加一个 `release()` 逐个 `free`，避免整表泄漏。
+
+</td>
+</tr>
+</table>
+
+```c
+// 反转的核心就三行，顺序不能错
+next = curr->next;   // 先存住后面
+curr->next = pre;    // 掉头
+pre = curr;          // pre 前进
+curr = next;         // curr 前进
+```
+
+<br>
+
+## ▶️ 怎么跑
+
+代码在 **Dev-C++** 里写的，`main` 为入口，直接按 F11 编译运行。
+
+命令行也行：
+
+```bash
+gcc main1001.cpp -o main1001 && ./main1001
+```
+
+> ⚠️ 源文件里有中文注释，用命令行编译时如果报编码错误，加 `-finput-charset=UTF-8`，或者直接在 Dev-C++ 里跑。
+
+<br>
+
+## 📮
+
+- GitHub：[@leejh2008](https://github.com/leejh2008)
+- Java 那边的姊妹仓库：[Java-study-routine](https://github.com/leejh2008/Java-study-routine)
+- 邮箱：lijinhong2008@outlook.com
+
+<div align="center">
+  <sub>指针第一次跑通的那天，印象比想象中深。</sub>
+</div>
