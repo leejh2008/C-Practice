@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+//链表
 //定义结构体变量，包括数据域和指针域
 typedef struct Node {
 	int data;
@@ -258,17 +259,67 @@ void printNode(Node *head) {
 	}
 	printf("\n");
 }
+//链表反转
 void reverse(Node **head) {
 	Node *pre = NULL;
 	Node *curr = *head;
 	Node *next = NULL;
 	while (curr != NULL) {
+		//将三个指向整体后移
 		next = curr->next;
 		curr->next = pre;
 		pre = curr;
 		curr = next;
 	}
+	//更新头结点
 	*head = pre;
+}
+//释放整条链表
+void release(Node *head) {
+	while (head != NULL) {
+		Node* next = head->next;
+		free(head);
+		head = next;
+	}
+}
+//把数据放入链表
+void append(Node **head, Node **tail, int data, int *len) {
+	Node *node = creatNode(data);
+	if (node == NULL)
+		return;
+	if (*head == NULL) {
+		*head = node;
+		*tail = node;
+	} else {
+		(*tail)->next = node;
+		*tail = node;
+	}
+	(*len)++;
+}
+
+//选择函数，决定先放谁
+Node *select(Node *l1, Node *l2, int *len) {
+	Node *head = NULL;
+	Node *tail = NULL;
+	*len = 0;
+	while (l1 != NULL && l2 != NULL) {
+		if (l1->data <= l2->data) {
+			append(&head, &tail, l1->data, len);
+			l1 = l1->next;
+		} else {
+			append(&head, &tail, l2->data, len);
+			l2 = l2->next;
+		}
+	}
+	while (l1 != NULL) {
+		append(&head, &tail, l1->data, len);
+		l1 = l1->next;
+	}
+	while (l2 != NULL) {
+		append(&head, &tail, l2->data, len);
+		l2 = l2->next;
+	}
+	return head;
 }
 int main() {
 	int index = 2;
